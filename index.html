@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Street Food Explorer</title>
+    <meta name="description" content="Discover the best world-class AI-powered street food recommendations, recipes, videos, and culture from around the globe. Based in Karachi.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="lang-en">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="sticky-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-fire-burner"></i>
+                <span data-td="logo">StreetBites</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" data-td="nav.home">Home</a></li>
+                <li><a href="#explore" data-td="nav.explore">Explore</a></li>
+                <li><a href="#recipes" data-td="nav.recipes">Recipes</a></li>
+                <li><a href="#videos" data-td="nav.videos">Videos</a></li>
+                <li><a href="#blog" data-td="nav.blog">Blog</a></li>
+                <li><a href="#testimonials" data-td="nav.testimonials">Reviews</a></li>
+                <li><a href="#contact" data-td="nav.contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="order-btn" class="special-btn" data-td="nav.order"><i class="fa-solid fa-motorcycle"></i> Order Now</button>
+                <button id="lang-toggle" class="lang-btn">EN / UR</button>
+                <button id="mobile-menu-btn" class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu-overlay">
+        <!-- populated by JS -->
+    </div>
+
+    <!-- Home Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content fade-in">
+            <h1 class="hero-title" data-td="hero.title">Taste the <span class="gradient-text">World's Streets</span></h1>
+            <p class="hero-tagline" data-td="hero.tagline">Your ultimate AI-powered guide to global street food culture, recipes, and hidden gems. From Karachi to the world.</p>
+            <div class="hero-buttons">
+                <a href="#explore" class="special-btn primary-btn" data-td="hero.btn.explore">Start Exploring <i class="fa-solid fa-compass"></i></a>
+                <a href="#recipes" class="special-btn secondary-btn" data-td="hero.btn.recipes">Get Recipes <i class="fa-solid fa-book-open"></i></a>
+            </div>
+        </div>
+        
+        <!-- Animated Food Carousel -->
+        <div class="carousel-container slide-in">
+            <div class="carousel-track">
+                <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="BBQ Skewers" class="special-hover"></div>
+                <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pizza Slice" class="special-hover"></div>
+                <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Tacos" class="special-hover"></div>
+                <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Meatballs" class="special-hover"></div>
+                <!-- duplicates for infinite scroll -->
+                <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="BBQ Skewers" class="special-hover"></div>
+                <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pizza Slice" class="special-hover"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Explore Section -->
+    <section id="explore" class="section explore-section">
+        <div class="section-header fade-in">
+            <h2 data-td="explore.title">Global <span class="gradient-text">Food Map</span></h2>
+            <p data-td="explore.desc">Interactive AI-powered recommendations based on your location and tastes.</p>
+        </div>
+        
+        <div class="map-container fade-in">
+            <!-- Simulated Interactive Map -->
+            <div class="world-map">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution.svg" alt="World Map Background" class="map-bg">
+                
+                <div class="map-pin special-hover" style="top: 40%; left: 65%;" data-city="Karachi" data-food="Bun Kebab & Biryani" data-rating="4.9">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="map-pin special-hover" style="top: 30%; left: 50%;" data-city="Istanbul" data-food="Döner Kebab" data-rating="4.8">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="map-pin special-hover" style="top: 25%; left: 80%;" data-city="Tokyo" data-food="Takoyaki" data-rating="4.9">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="map-pin special-hover" style="top: 45%; left: 20%;" data-city="Mexico City" data-food="Tacos al Pastor" data-rating="4.9">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                
+                <!-- Popup Card -->
+                <div id="map-popup" class="map-popup hidden">
+                    <h3 id="popup-city">City</h3>
+                    <p class="ai-badge"><i class="fa-solid fa-robot"></i> AI Recommended</p>
+                    <p id="popup-food" class="food-name">Food</p>
+                    <div class="rating"><i class="fa-solid fa-star"></i> <span id="popup-rating">5.0</span></div>
+                </div>
+            </div>
+            
+            <!-- AI Recommendation Sidebar -->
+            <div class="ai-recommendations slide-in">
+                <h3 data-td="explore.ai.title"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Picks For You</h3>
+                <div class="rec-list">
+                    <div class="rec-card special-hover">
+                        <img src="https://images.unsplash.com/photo-1626200419199-391ae4be7a41?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Biryani">
+                        <div class="rec-info">
+                            <h4>Karachi Biryani</h4>
+                            <p>Spicy, aromatic rice dish.</p>
+                        </div>
+                    </div>
+                    <div class="rec-card special-hover">
+                        <img src="https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Tacos">
+                        <div class="rec-info">
+                            <h4>Street Tacos</h4>
+                            <p>Authentic Mexican flavor.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipes Section -->
+    <section id="recipes" class="section alternate-bg">
+        <div class="section-header fade-in">
+            <h2 data-td="recipes.title">AI-Generated <span class="gradient-text">Recipes</span></h2>
+            <p data-td="recipes.desc">Authentic step-by-step street food recipes customized by AI.</p>
+        </div>
+        
+        <div class="filter-container fade-in">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="asian">Asian</button>
+            <button class="filter-btn" data-filter="middle-east">Middle Eastern</button>
+            <button class="filter-btn" data-filter="americas">Americas</button>
+        </div>
+        
+        <div class="recipe-grid">
+            <!-- Recipe Card 1 -->
+            <div class="recipe-card fade-in" data-category="asian">
+                <div class="recipe-img-container special-hover">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Samosa Chaat">
+                    <span class="recipe-time"><i class="fa-regular fa-clock"></i> 30m</span>
+                </div>
+                <div class="recipe-content">
+                    <h3>Samosa Chaat</h3>
+                    <p class="recipe-tags"><span class="country">🇵🇰 Pakistan</span> <span class="ai-badge"><i class="fa-solid fa-robot"></i></span></p>
+                    <p class="recipe-preview">Crumbled vegetable samosas topped with tangy tamarind chutney, yogurt, and sev.</p>
+                    <button class="text-btn special-btn" onclick="openRecipeModal('samosa-chaat')">View Recipe <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+            
+            <!-- Recipe Card 2 -->
+            <div class="recipe-card fade-in" data-category="americas">
+                <div class="recipe-img-container special-hover">
+                    <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Arepas">
+                    <span class="recipe-time"><i class="fa-regular fa-clock"></i> 45m</span>
+                </div>
+                <div class="recipe-content">
+                    <h3>Stuffed Arepas</h3>
+                    <p class="recipe-tags"><span class="country">🇨🇴 Colombia</span> <span class="ai-badge"><i class="fa-solid fa-robot"></i></span></p>
+                    <p class="recipe-preview">Crispy cornmeal cakes stuffed with shredded beef, black beans, and cheese.</p>
+                    <button class="text-btn special-btn" onclick="openRecipeModal('arepas')">View Recipe <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+            
+            <!-- Recipe Card 3 -->
+            <div class="recipe-card fade-in" data-category="middle-east">
+                <div class="recipe-img-container special-hover">
+                    <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Falafel Wrap">
+                    <span class="recipe-time"><i class="fa-regular fa-clock"></i> 25m</span>
+                </div>
+                <div class="recipe-content">
+                    <h3>Classic Falafel</h3>
+                    <p class="recipe-tags"><span class="country">🇪🇬 Egypt</span> <span class="ai-badge"><i class="fa-solid fa-robot"></i></span></p>
+                    <p class="recipe-preview">Crispy deep-fried chickpea balls wrapped in warm pita with tahini sauce.</p>
+                    <button class="text-btn special-btn" onclick="openRecipeModal('falafel')">View Recipe <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section id="videos" class="section videos-section">
+        <div class="section-header fade-in">
+            <h2 data-td="videos.title">Street Food <span class="gradient-text">In Action</span></h2>
+            <p data-td="videos.desc">Watch mesmerizing street food preparation from master chefs worldwide.</p>
+        </div>
+        
+        <div class="video-grid">
+            <div class="video-card fade-in special-hover">
+                <div class="video-wrapper">
+                    <iframe width="100%" height="250" src="https://www.youtube.com/embed/tgbNymZ7vqY?mute=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="video-info">
+                    <h3>Thai Street Food Masterclass</h3>
+                    <p>Bangkok's finest Pad Thai makers.</p>
+                </div>
+            </div>
+            
+            <div class="video-card fade-in special-hover">
+                <div class="video-wrapper">
+                    <iframe width="100%" height="250" src="https://www.youtube.com/embed/LXb3EKWsInQ?mute=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="video-info">
+                    <h3>Karachi Bun Kebab</h3>
+                    <p>The iconic street food of Burns Road.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="section alternate-bg">
+        <div class="section-header fade-in">
+            <h2 data-td="blog.title">Culture & <span class="gradient-text">Trends</span></h2>
+            <p data-td="blog.desc">AI-generated insights into global street food culture.</p>
+        </div>
+        
+        <div class="blog-grid fade-in">
+            <article class="blog-post special-hover">
+                <img src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Night Market">
+                <div class="blog-content">
+                    <span class="blog-date">Feb 25, 2026</span>
+                    <h3>The Rise of Gourmet Street Food</h3>
+                    <p>How traditional street vendors are elevating their craft to Michelin-star levels...</p>
+                    <a href="#" class="read-more">Read Article</a>
+                </div>
+            </article>
+            <article class="blog-post special-hover">
+                <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Spices">
+                <div class="blog-content">
+                    <span class="blog-date">Feb 20, 2026</span>
+                    <h3>Essential Spices of South Asia</h3>
+                    <p>A deep dive into the aromatic world of karahi, biryani, and chaat masalas...</p>
+                    <a href="#" class="read-more">Read Article</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials-section">
+        <div class="section-header fade-in">
+            <h2 data-td="reviews.title">Foodie <span class="gradient-text">Testimonials</span></h2>
+            <p data-td="reviews.desc">AI-summarized highlights from our global community.</p>
+        </div>
+        
+        <div class="testimonial-slider fade-in">
+            <div class="testimonial-card special-hover">
+                <div class="user-info">
+                    <img src="https://i.pravatar.cc/150?img=32" alt="Sarah" class="avatar">
+                    <div>
+                        <h4>Sarah Jenkins</h4>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    </div>
+                </div>
+                <p class="review-text">"The AI recipe recommendations are mind-blowing! I made authentic tasting tacos at home."</p>
+                <div class="ai-summary"><i class="fa-solid fa-wand-magic-sparkles"></i> <strong>AI Highlight:</strong> High praise for recipe accuracy.</div>
+            </div>
+            
+            <div class="testimonial-card special-hover">
+                <div class="user-info">
+                    <img src="https://i.pravatar.cc/150?img=11" alt="Ali" class="avatar">
+                    <div>
+                        <h4>Ali Hassan</h4>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                    </div>
+                </div>
+                <p class="review-text">"Loved the feature highlighting Karachi's Burns Road. Very accurate and visually stunning site."</p>
+                <div class="ai-summary"><i class="fa-solid fa-wand-magic-sparkles"></i> <strong>AI Highlight:</strong> Appreciated local Karachi food coverage.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section alternate-bg">
+        <div class="section-header fade-in">
+            <h2 data-td="contact.title">Get in <span class="gradient-text">Touch</span></h2>
+            <p data-td="contact.desc">Reach out for business inquiries, collaborations, or feedback.</p>
+        </div>
+        
+        <div class="contact-container fade-in">
+            <div class="contact-info">
+                <div class="info-card special-hover">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <h3>Ghulam Abbas Awan</h3>
+                    <p>Founder & Lead Developer</p>
+                </div>
+                <div class="info-card special-hover">
+                    <i class="fa-solid fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p>+92-313-2323695</p>
+                </div>
+                <div class="info-card special-hover">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h3>Location</h3>
+                    <p>Karachi, Pakistan</p>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="special-hover"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="special-hover"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="special-hover"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="special-hover"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" required placeholder=" " class="special-hover input-field">
+                    <label for="name" data-td="contact.form.name">Full Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" required placeholder=" " class="special-hover input-field">
+                    <label for="email" data-td="contact.form.email">Email Address</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" required placeholder=" " rows="5" class="special-hover input-field"></textarea>
+                    <label for="message" data-td="contact.form.msg">Your Message</label>
+                </div>
+                <button type="submit" class="special-btn primary-btn submit-btn" data-td="contact.form.btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fa-solid fa-fire-burner"></i> StreetBites
+            </div>
+            <p>&copy; 2026 Global Street Food Explorer. Designed by Ghulam Abbas Awan.</p>
+            <p>Powered by AI.</p>
+        </div>
+    </footer>
+
+    <!-- Order Modal Simulation -->
+    <div id="order-modal" class="modal">
+        <div class="modal-content slide-in">
+            <span class="close-modal">&times;</span>
+            <h2><i class="fa-solid fa-wand-magic-sparkles"></i> AI Order Assistant</h2>
+            <div class="order-simulation" id="order-sim">
+                <p>Hello! I am your AI assistant. What street food would you like to order today?</p>
+                <div class="ai-suggestions">
+                    <button class="suggestion-btn special-hover" onclick="simulateOrder('Karachi Bun Kebab')">Karachi Bun Kebab</button>
+                    <button class="suggestion-btn special-hover" onclick="simulateOrder('Spicy Chicken Tikka')">Spicy Chicken Tikka</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recipe Modal -->
+    <div id="recipe-modal" class="modal">
+        <div class="modal-content slide-in" style="max-width: 800px;">
+            <span class="close-modal">&times;</span>
+            <div id="recipe-details"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
